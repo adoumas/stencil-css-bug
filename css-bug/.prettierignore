@@ -1,0 +1,10 @@
+# place any directories created by the Stencil compilation process here
+dist
+www
+src_old
+node_modules
+.storybook
+*.html
+*.spec.tsx
+*.spec.ts
+*.stories.js

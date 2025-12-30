@@ -1,0 +1,13 @@
+.my-component {
+  --theme-primary-color: #2c3e50;
+  --theme-primary-opacity: 10%;
+  --theme-secondary-color: #0a0a0a;
+  --theme-secondary-opacity: 20%;
+
+  display: block;
+  color: color-mix(
+    in srgb,
+    var(--theme-primary-color) var(--theme-primary-opacity),
+    var(--theme-secondary-color) var(--theme-secondary-opacity)
+  );
+}
